@@ -1,3 +1,2 @@
-require('./bootstrap');
-
-require('alpinejs');
+import '../css/app.css';
+import './bootstrap';
